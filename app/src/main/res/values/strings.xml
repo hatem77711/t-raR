@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Rat</string>
+    <string name="nav_sanctuary">Sanctuary</string>
+    <string name="nav_breeds">Breeds</string>
+    <string name="nav_guide">Care Guide</string>
+    <string name="sanctuary_subtitle">Pocket Rat Sanctuary</string>
+    <string name="breeds_title">Fancy Rat Atlas</string>
+    <string name="guide_title">Whisker &amp; Pantry Guide</string>
+    <string name="tap_hint">Tap nose to boop, ears for scritches, belly to popcorn</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_set_companion">Bring to Sanctuary</string>
+</resources>
